@@ -5,7 +5,7 @@ allowBuilds:
   sharp: true
 
 overrides:
-  deepmerge-ts@<8.0.0: '^8.0.2'
+  deepmerge-ts@<8.0.0: '^9.0.0'
   sharp@<0.35.4: '^0.35.4'
   svgo@4: '^4.1.0'
 minimumReleaseAgeExclude:
